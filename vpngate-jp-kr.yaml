@@ -1136,13 +1136,12 @@ proxies:
       2RKC8NmujZ3l6G5lvBndSo9rvgW8uzTKcX8wqyWeqIggnRew5fQ17w2fmKHSU9Qj
       uwbEngABXK3h1neHcLe0xUKmzxE/fdYeQA6PxzE0dA==
       -----END CERTIFICATE-----
-
 proxy-groups:
   - name: "自动切换-JP"
     type: url-test
     url: "https://1.1.1.1/cdn-cgi/trace"
     expected-status: 200
-    interval: 30
+    interval: 180
     tolerance: 80
     lazy: false
     proxies:
@@ -1151,8 +1150,6 @@ proxy-groups:
       - "JP-03-laud-6f4d"
       - "JP-04-vpn349283646-8f1f"
       - "JP-05-vpn579014654-253b"
-      - "JP-06-vpn413988511-cea5"
-      - "JP-07-vpn110457251-cf94"
       - "JP-08-vpn538168028-8ebd"
       - "JP-09-vpn718820171-65e9"
       - "JP-10-vpn259839631-303d"
@@ -1166,19 +1163,15 @@ proxy-groups:
     type: url-test
     url: "https://1.1.1.1/cdn-cgi/trace"
     expected-status: 200
-    interval: 30
+    interval: 180
     tolerance: 80
     lazy: false
     proxies:
-      - "KR-01-vpn277531939-7c84"
       - "KR-02-vpn459915723-7023"
-      - "KR-03-vpn291709624-9156"
       - "KR-04-vpn239222670-1f71"
       - "KR-05-vpn638037739-b52a"
       - "KR-06-vpn749088649-2b1c"
       - "KR-07-vpn972816741-a407"
-      - "KR-08-vpn927134651-21cc"
-      - "KR-09-vpn486068759-e29a"
       - "KR-10-vpn884436880-0424"
       - "KR-11-vpn245991571-b4e7"
       - "KR-12-vpn317514449-e909"
@@ -1190,7 +1183,7 @@ proxy-groups:
     type: fallback
     url: "https://1.1.1.1/cdn-cgi/trace"
     expected-status: 200
-    interval: 30
+    interval: 180
     lazy: false
     proxies:
       - "自动切换-JP"
@@ -1207,8 +1200,6 @@ proxy-groups:
       - "JP-03-laud-6f4d"
       - "JP-04-vpn349283646-8f1f"
       - "JP-05-vpn579014654-253b"
-      - "JP-06-vpn413988511-cea5"
-      - "JP-07-vpn110457251-cf94"
       - "JP-08-vpn538168028-8ebd"
       - "JP-09-vpn718820171-65e9"
       - "JP-10-vpn259839631-303d"
@@ -1218,15 +1209,11 @@ proxy-groups:
       - "JP-14-vpn390172289-236d"
       - "JP-15-vpn155661302-1536"
       - "JP-16-vpn583910894-2931"
-      - "KR-01-vpn277531939-7c84"
       - "KR-02-vpn459915723-7023"
-      - "KR-03-vpn291709624-9156"
       - "KR-04-vpn239222670-1f71"
       - "KR-05-vpn638037739-b52a"
       - "KR-06-vpn749088649-2b1c"
       - "KR-07-vpn972816741-a407"
-      - "KR-08-vpn927134651-21cc"
-      - "KR-09-vpn486068759-e29a"
       - "KR-10-vpn884436880-0424"
       - "KR-11-vpn245991571-b4e7"
       - "KR-12-vpn317514449-e909"
@@ -1234,6 +1221,5 @@ proxy-groups:
       - "KR-14-vpn375522799-801d"
       - "KR-15-vpn905080157-919c"
       - "KR-16-vpn780884596-f804"
-
 rules:
   - MATCH,节点选择
